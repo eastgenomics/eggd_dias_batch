@@ -213,7 +213,7 @@
         "headJobOnDemand": true
     },
     "access": {
-        "allProjects":"CONTRIBUTE",
+        "allProjects":"VIEW",
         "project": "CONTRIBUTE"
     },
     "developers":[
